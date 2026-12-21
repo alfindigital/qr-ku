@@ -45,11 +45,11 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { useQrHistory } from "@/hooks/use-qr-history";
+import { buildShareUrl, stripWifiPassword } from "@/lib/qr-privacy";
 import {
   buildVCard,
   contrastRatio,
   decodeState,
-  encodeState,
   PRINT_SIZES,
 } from "@/lib/qr-utils";
 
@@ -299,7 +299,7 @@ export function QrGenerator() {
         const st = decodeState<Partial<DraftState>>(shared);
         if (st) {
           if (st.type && TAB_LABELS[st.type as ContentType]) setType(st.type as ContentType);
-          if (st.form) setForm((f) => ({ ...f, ...st.form }));
+          if (st.form) setForm((f) => ({ ...f, ...stripWifiPassword(st).form }));
           if (st.color) setColor(st.color);
           if (typeof st.bgTransparent === "boolean") setBgTransparent(st.bgTransparent);
           if (st.bgColor) setBgColor(st.bgColor);
@@ -323,8 +323,12 @@ export function QrGenerator() {
       const raw = localStorage.getItem(DRAFT_KEY);
       if (raw) {
         const parsed = JSON.parse(raw) as Partial<DraftState>;
+        // Older drafts may still hold a WiFi password: scrub and rewrite storage.
+        if (typeof parsed.form?.wifiPass === "string" && parsed.form.wifiPass !== "") {
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(stripWifiPassword(parsed)));
+        }
         if (parsed.type && TAB_LABELS[parsed.type as ContentType]) setType(parsed.type as ContentType);
-        if (parsed.form) setForm((f) => ({ ...f, ...parsed.form }));
+        if (parsed.form) setForm((f) => ({ ...f, ...stripWifiPassword(parsed).form }));
         const validTheme = THEMES.find((t) => t.id === parsed.themeId);
         if (validTheme) setThemeId(validTheme.id);
         else {
@@ -380,7 +384,7 @@ export function QrGenerator() {
       printSize,
     };
     try {
-      localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+      localStorage.setItem(DRAFT_KEY, JSON.stringify(stripWifiPassword(draft)));
     } catch {
       // ignore quota errors (e.g. oversized logo)
     }
@@ -595,11 +599,15 @@ export function QrGenerator() {
       return;
     }
     const state = { type, form, color, bgTransparent, bgColor, shape, caption, ecLevel, printSize };
-    const encoded = encodeState(state);
-    const url = `${window.location.origin}${window.location.pathname}#s=${encoded}`;
+    // The WiFi password is left out of the link; the recipient types it themselves.
+    const url = buildShareUrl(`${window.location.origin}${window.location.pathname}`, state);
     try {
       await navigator.clipboard.writeText(url);
-      toast.success("Link editor disalin — tempel di WA/email untuk berbagi");
+      toast.success(
+        type === "wifi" && form.wifiEnc !== "nopass" && form.wifiPass
+          ? "Link editor disalin. Password WiFi tidak ikut, penerima perlu mengisinya sendiri."
+          : "Link editor disalin — tempel di WA/email untuk berbagi",
+      );
     } catch {
       // Fallback for browsers without clipboard perms
       window.prompt("Salin link ini:", url);
