@@ -1,44 +1,35 @@
-# QR-Ku — QR Code Generator & Toolkit
+# QRku: Pembuat QR Code Gratis
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://typescriptlang.org)
 
-Pembuat QR code serbaguna untuk berbagai kebutuhan: WiFi, WhatsApp, vCard kontak, menu restoran, dan QR umum. Gratis, privat, berjalan di browser.
+Pembuat QR code di browser untuk WiFi, WhatsApp, kontak (vCard), link menu restoran, dan teks atau link biasa. Untuk pemilik warung, kafe, dan siapa pun yang butuh QR cepat tanpa daftar akun.
 
-**Live:** https://qr-ku.pages.dev
+**Coba langsung: https://qrku.alfindigital.com**
 
----
+## Yang bisa dilakukan
 
-## Fitur
+- Jenis QR: link, WhatsApp (dengan pesan otomatis), teks, email, telepon, lokasi Google Maps, WiFi, dan kartu kontak vCard. Halaman khusus tersedia untuk QR menu restoran.
+- Atur tampilan: warna, bentuk titik, logo di tengah, teks di bawah QR, tingkat koreksi kesalahan, dan ukuran cetak.
+- Unduh sebagai PNG, SVG, atau PDF A4, salin gambar, atau bagikan tautan editor.
+- Riwayat QR yang pernah disimpan, tersimpan di browser perangkatmu. Password WiFi tidak ikut disimpan ke riwayat.
+- Isian kamu diproses di browser dan tidak dikirim ke server aplikasi. Situs ini di-host lewat Lovable, yang menambahkan skrip statistik pengunjung miliknya sendiri.
 
-- 📶 **QR WiFi** — Bagikan password WiFi tanpa mengetiknya
-- 💬 **QR WhatsApp** — Link langsung ke chat WA tanpa simpan nomor
-- 👤 **QR vCard** — Kartu nama digital
-- 🍽️ **QR Menu Restoran** — Buat QR menu dengan satu klik
-- 📋 **Riwayat** — Simpan QR yang pernah dibuat
-- 📲 **PWA** — Bisa dipasang di HP
+## Jalankan di komputer sendiri
 
----
-
-## Quick Start
+Repo ini memakai bun (`bun.lock`).
 
 ```bash
 git clone https://github.com/alfindigital/qr-ku.git
 cd qr-ku
-npm install
-npm run dev
-npm run build
+bun install
+bun run dev
 ```
 
----
+Perintah lain: `bun run lint`, `bun run build`.
 
-## Stack
+## Teknologi
 
-- TanStack Start + TypeScript 5
-- Tailwind CSS + shadcn/ui
-- PWA ready
-
----
+TanStack Start, React, TypeScript, Tailwind CSS, shadcn/ui.
 
 ## Kontribusi
 
