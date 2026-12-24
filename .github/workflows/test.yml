@@ -17,4 +17,5 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
       - run: bun scripts/check-wifi-privacy.ts
+      - run: bun scripts/check-labels.ts
       - run: bun run build
