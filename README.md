@@ -6,11 +6,15 @@ Pembuat QR code di browser untuk WiFi, WhatsApp, kontak (vCard), link menu resto
 
 **Coba langsung: https://qrku.alfindigital.com**
 
-## [Print Studio](https://qrku.alfindigital.com/#studio) ? [English](https://qrku.alfindigital.com/#en)
+## Print Studio
 
-Upload a UTF-8 CSV with two columns, label and data. Generate up to 200 QR codes and print 12 labels per A4 sheet. Each QR is decoded locally and checked against the original data. Test one paper copy before printing the entire batch.
+[Buka Print Studio](https://qrku.alfindigital.com/#studio) · [English](https://qrku.alfindigital.com/#en)
 
-Gunakan CSV maksimal 250 KB. Nama label maksimal 32 karakter dan isi QR maksimal 500 byte. Ganti data contoh sebelum mencetak. Simpan CSV WiFi dengan aman karena isinya mencakup kata sandi.
+Unggah CSV UTF-8 dengan dua kolom, `label` dan `data`. Sekali proses bisa membuat sampai 200 QR, 12 label per lembar A4. Tiap QR dibaca ulang di browser dan dicocokkan dengan data asalnya. Cetak satu lembar percobaan sebelum mencetak semuanya.
+
+CSV maksimal 250 KB, nama label maksimal 32 karakter, isi QR maksimal 500 byte. Ganti data contoh sebelum mencetak. Simpan CSV WiFi dengan aman karena isinya mencakup kata sandi.
+
+*English: upload a CSV with `label` and `data` columns to print up to 200 verified QR labels, 12 per A4 sheet.*
 
 ```csv
 label,data
