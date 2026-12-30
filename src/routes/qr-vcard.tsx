@@ -10,10 +10,10 @@ export const Route = createFileRoute("/qr-vcard")({
       { name: "description", content: "Bikin QR kartu nama digital gratis. Scan sekali, kontak langsung tersimpan di HP: nama, nomor, email, alamat, website." },
       { property: "og:title", content: "Kartu Nama Digital — Scan & Simpan Kontak" },
       { property: "og:description", content: "Format vCard standar, kompatibel iPhone & Android. Gratis tanpa login." },
-      { property: "og:url", content: "https://qrku.alfindigital.com/qr-vcard" },
+      { property: "og:url", content: "https://qr-ku.web.id/qr-vcard" },
       { property: "og:type", content: "article" },
     ],
-    links: [{ rel: "canonical", href: "https://qrku.alfindigital.com/qr-vcard" }],
+    links: [{ rel: "canonical", href: "https://qr-ku.web.id/qr-vcard" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/qr-vcard")({
           author: { "@type": "Organization", name: "QRku" },
           publisher: { "@type": "Organization", name: "QRku" },
           datePublished: "2026-01-01",
-          mainEntityOfPage: "https://qrku.alfindigital.com/qr-vcard",
+          mainEntityOfPage: "https://qr-ku.web.id/qr-vcard",
         }),
       },
     ],

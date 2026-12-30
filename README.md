@@ -4,11 +4,11 @@
 
 Pembuat QR code di browser untuk WiFi, WhatsApp, kontak (vCard), link menu restoran, dan teks atau link biasa. Untuk pemilik warung, kafe, dan siapa pun yang butuh QR cepat tanpa daftar akun.
 
-**Coba langsung: https://qrku.alfindigital.com**
+**Coba langsung: https://qr-ku.web.id**
 
 ## Print Studio
 
-[Buka Print Studio](https://qrku.alfindigital.com/#studio) · [English](https://qrku.alfindigital.com/#en)
+[Buka Print Studio](https://qr-ku.web.id/#studio) · [English](https://qr-ku.web.id/#en)
 
 Unggah CSV UTF-8 dengan dua kolom, `label` dan `data`. Sekali proses bisa membuat sampai 200 QR, 12 label per lembar A4. Tiap QR dibaca ulang di browser dan dicocokkan dengan data asalnya. Cetak satu lembar percobaan sebelum mencetak semuanya.
 

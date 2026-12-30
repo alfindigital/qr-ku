@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://qrku.alfindigital.com/sitemap.xml
+Sitemap: https://qr-ku.web.id/sitemap.xml

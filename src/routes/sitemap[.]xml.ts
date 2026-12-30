@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
-const BASE_URL = "https://qrku.alfindigital.com";
+const BASE_URL = "https://qr-ku.web.id";
 
 interface SitemapEntry {
   path: string;

@@ -10,10 +10,10 @@ export const Route = createFileRoute("/qr-whatsapp")({
       { name: "description", content: "Bikin QR Code WhatsApp gratis dengan pesan otomatis. Pelanggan scan langsung chat, cocok untuk UMKM, toko online, dan katalog produk." },
       { property: "og:title", content: "QR Code WhatsApp — Scan Langsung Chat" },
       { property: "og:description", content: "Auto-isi pesan pembuka, nomor otomatis normalize ke format +62. Gratis tanpa login." },
-      { property: "og:url", content: "https://qrku.alfindigital.com/qr-whatsapp" },
+      { property: "og:url", content: "https://qr-ku.web.id/qr-whatsapp" },
       { property: "og:type", content: "article" },
     ],
-    links: [{ rel: "canonical", href: "https://qrku.alfindigital.com/qr-whatsapp" }],
+    links: [{ rel: "canonical", href: "https://qr-ku.web.id/qr-whatsapp" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/qr-whatsapp")({
           author: { "@type": "Organization", name: "QRku" },
           publisher: { "@type": "Organization", name: "QRku" },
           datePublished: "2026-01-01",
-          mainEntityOfPage: "https://qrku.alfindigital.com/qr-whatsapp",
+          mainEntityOfPage: "https://qr-ku.web.id/qr-whatsapp",
         }),
       },
     ],

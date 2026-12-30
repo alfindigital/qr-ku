@@ -18,10 +18,10 @@ export const Route = createFileRoute("/contoh-qr-code")({
         content:
           "Lihat contoh nyata QR Code untuk menu, WiFi, WhatsApp, kartu nama, plus panduan scan lewat kamera bawaan HP.",
       },
-      { property: "og:url", content: "https://qrku.alfindigital.com/contoh-qr-code" },
+      { property: "og:url", content: "https://qr-ku.web.id/contoh-qr-code" },
       { property: "og:type", content: "article" },
     ],
-    links: [{ rel: "canonical", href: "https://qrku.alfindigital.com/contoh-qr-code" }],
+    links: [{ rel: "canonical", href: "https://qr-ku.web.id/contoh-qr-code" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -32,7 +32,7 @@ export const Route = createFileRoute("/contoh-qr-code")({
           author: { "@type": "Organization", name: "QRku" },
           publisher: { "@type": "Organization", name: "QRku" },
           datePublished: "2026-01-01",
-          mainEntityOfPage: "https://qrku.alfindigital.com/contoh-qr-code",
+          mainEntityOfPage: "https://qr-ku.web.id/contoh-qr-code",
         }),
       },
       {

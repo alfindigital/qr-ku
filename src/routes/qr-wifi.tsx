@@ -10,10 +10,10 @@ export const Route = createFileRoute("/qr-wifi")({
       { name: "description", content: "Bikin QR Code WiFi gratis dalam 30 detik. Pelanggan tinggal scan, langsung terhubung tanpa ketik password." },
       { property: "og:title", content: "QR Code WiFi Gratis — Scan Langsung Konek" },
       { property: "og:description", content: "Format WPA/WEP/tanpa password, hidden SSID, download PNG/SVG. 100% gratis." },
-      { property: "og:url", content: "https://qrku.alfindigital.com/qr-wifi" },
+      { property: "og:url", content: "https://qr-ku.web.id/qr-wifi" },
       { property: "og:type", content: "article" },
     ],
-    links: [{ rel: "canonical", href: "https://qrku.alfindigital.com/qr-wifi" }],
+    links: [{ rel: "canonical", href: "https://qr-ku.web.id/qr-wifi" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/qr-wifi")({
           author: { "@type": "Organization", name: "QRku" },
           publisher: { "@type": "Organization", name: "QRku" },
           datePublished: "2026-01-01",
-          mainEntityOfPage: "https://qrku.alfindigital.com/qr-wifi",
+          mainEntityOfPage: "https://qr-ku.web.id/qr-wifi",
         }),
       },
     ],

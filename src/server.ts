@@ -68,13 +68,17 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
 
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
+    let result: Response;
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      result = await normalizeCatastrophicSsrResponse(response);
     } catch (error) {
       console.error(error);
-      return brandedErrorResponse();
+      result = brandedErrorResponse();
     }
+    const response = new Response(result.body, result);
+    response.headers.set("X-Content-Type-Options", "nosniff");
+    return response;
   },
 };

@@ -10,10 +10,10 @@ export const Route = createFileRoute("/qr-menu-restoran")({
       { name: "description", content: "Bikin QR Menu digital gratis. Pelanggan scan, langsung buka menu di HP. Cocok untuk warung, cafe, hotel, dan restoran modern." },
       { property: "og:title", content: "QR Menu Restoran — Modern & Hemat Cetak" },
       { property: "og:description", content: "Link ke menu PDF/Google Drive/Instagram. Update kapan saja tanpa cetak ulang." },
-      { property: "og:url", content: "https://qrku.alfindigital.com/qr-menu-restoran" },
+      { property: "og:url", content: "https://qr-ku.web.id/qr-menu-restoran" },
       { property: "og:type", content: "article" },
     ],
-    links: [{ rel: "canonical", href: "https://qrku.alfindigital.com/qr-menu-restoran" }],
+    links: [{ rel: "canonical", href: "https://qr-ku.web.id/qr-menu-restoran" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/qr-menu-restoran")({
           author: { "@type": "Organization", name: "QRku" },
           publisher: { "@type": "Organization", name: "QRku" },
           datePublished: "2026-01-01",
-          mainEntityOfPage: "https://qrku.alfindigital.com/qr-menu-restoran",
+          mainEntityOfPage: "https://qr-ku.web.id/qr-menu-restoran",
         }),
       },
     ],

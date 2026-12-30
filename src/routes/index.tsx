@@ -19,9 +19,9 @@ export const Route = createFileRoute("/")({
         property: "og:description",
         content: "Buat QR Code dari link, WhatsApp, atau tulisan. Mudah dan cepat.",
       },
-      { property: "og:url", content: "https://qrku.alfindigital.com/" },
+      { property: "og:url", content: "https://qr-ku.web.id/" },
     ],
-    links: [{ rel: "canonical", href: "https://qrku.alfindigital.com/" }],
+    links: [{ rel: "canonical", href: "https://qr-ku.web.id/" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "WebSite",
           name: "QRku",
-          url: "https://qrku.alfindigital.com/",
+          url: "https://qr-ku.web.id/",
         }),
       },
       {
@@ -38,8 +38,8 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "QRku",
-          url: "https://qrku.alfindigital.com/",
-          logo: "https://qrku.alfindigital.com/favicon.svg",
+          url: "https://qr-ku.web.id/",
+          logo: "https://qr-ku.web.id/favicon.svg",
         }),
       },
       {
