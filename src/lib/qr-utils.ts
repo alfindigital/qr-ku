@@ -48,6 +48,18 @@ export function encodeState(obj: unknown): string {
   return b64.replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
+// Aplikasi email membaca "+" apa adanya, jadi spasi harus ditulis %20 (RFC 6068).
+export function buildMailto(email: string, subject: string, body: string): string {
+  const query = [
+    ["subject", subject.trim()],
+    ["body", body.trim()],
+  ]
+    .filter(([, value]) => value)
+    .map(([key, value]) => `${key}=${encodeURIComponent(value)}`)
+    .join("&");
+  return `mailto:${email}${query ? `?${query}` : ""}`;
+}
+
 export function decodeState<T = unknown>(s: string): T | null {
   try {
     let b64 = s.replace(/-/g, "+").replace(/_/g, "/");

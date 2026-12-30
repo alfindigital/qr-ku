@@ -47,6 +47,7 @@ import { toast } from "sonner";
 import { useQrHistory } from "@/hooks/use-qr-history";
 import { buildShareUrl, stripWifiPassword } from "@/lib/qr-privacy";
 import {
+  buildMailto,
   buildVCard,
   contrastRatio,
   decodeState,
@@ -211,11 +212,7 @@ function buildData(type: ContentType, f: FormState) {
   if (type === "email") {
     const e = f.email.trim();
     if (!e) return "";
-    const params = new URLSearchParams();
-    if (f.emailSubject.trim()) params.set("subject", f.emailSubject.trim());
-    if (f.emailBody.trim()) params.set("body", f.emailBody.trim());
-    const q = params.toString();
-    return `mailto:${e}${q ? `?${q}` : ""}`;
+    return buildMailto(e, f.emailSubject, f.emailBody);
   }
   if (type === "phone") {
     const n = normalizePhone(f.phone);

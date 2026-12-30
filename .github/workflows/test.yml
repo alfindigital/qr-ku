@@ -18,4 +18,5 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun scripts/check-wifi-privacy.ts
       - run: bun scripts/check-labels.ts
+      - run: bun scripts/check-mailto.ts
       - run: bun run build
